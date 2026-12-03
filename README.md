@@ -1,4 +1,6 @@
-## Hi there 👋
+ <p align="center">
+  <img src="assets/banner.svg" alt="Computer Vision and 3D Perception" width="100%">
+</p>
 
 <!--
 **shruthi-rk-cv/shruthi-rk-cv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
