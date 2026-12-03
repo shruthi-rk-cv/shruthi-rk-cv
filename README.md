@@ -1,4 +1,4 @@
- <p align="center">
+<p align="center">
   <img src="assets/banner.svg" alt="Computer Vision and 3D Perception" width="100%">
 </p>
 
